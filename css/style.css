@@ -1,0 +1,20 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.banquet-slider img {
+    height: 350px;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .banquet-slider img {
+        height: 220px;
+    }
+}
